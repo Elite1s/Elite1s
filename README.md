@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Elite1s 👋
 
-<!--
-**Elite1s/Elite1s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Pronouns:** he/him
 
-Here are some ideas to get you started:
+## About Me
+- Learning to become a cybersecurity expert (locked in for the future)
+- Beginner coder, striving to improve every day
+- Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- C / C#
+- Cybersecurity fundamentals (learning)
+
+## Projects
+- **Python Calculator** – Simple command-line calculator with advanced functions  
+
+## Interests
+- Coding, Video games, etc
+- Chatting about programming
+- Locking in
+- Anime
+- Music
+
+## Contact
+- [GitHub](https://github.com/Elite1s)
